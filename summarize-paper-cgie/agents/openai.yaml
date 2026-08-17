@@ -1,0 +1,4 @@
+interface:
+  display_name: "CGIE 논문 정리"
+  short_description: "논문을 Context, Gap, Innovation, Evaluation으로 정리"
+  default_prompt: "Use $summarize-paper-cgie to organize this paper using the CGIE model."
